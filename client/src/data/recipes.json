@@ -1,0 +1,3624 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-08-15",
+  "recipes": [
+    {
+      "id": "recipe_tomato_egg",
+      "name": "番茄炒蛋",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "番茄",
+        "鸡蛋"
+      ],
+      "methods": [
+        "炒"
+      ],
+      "flavors": [
+        "咸鲜",
+        "微酸甜"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 8,
+      "cookMinutes": 7,
+      "ingredients": [
+        {
+          "ingredientId": "ing_012",
+          "name": "番茄",
+          "amount": 2,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_025",
+          "name": "鸡蛋",
+          "amount": 3,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 3,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切番茄",
+          "description": "番茄去蒂后切成大小接近的块；小葱切葱花。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调蛋液",
+          "description": "鸡蛋打散，加入一小撮盐，搅至蛋清蛋黄完全融合。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炒嫩鸡蛋",
+          "description": "锅烧热后加约一半食用油，倒入蛋液；边缘凝固时轻推成大块，仍略湿润时盛出。",
+          "durationSeconds": 90,
+          "heatLevel": "中火",
+          "tip": "不要炒到完全干硬。"
+        },
+        {
+          "order": 2,
+          "title": "炒出番茄汁",
+          "description": "原锅补油，下番茄和少量盐翻炒；番茄变软并析出汤汁时加白糖。",
+          "durationSeconds": 180,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "合炒收尾",
+          "description": "倒回鸡蛋，快速翻匀，让蛋块裹上番茄汁；撒葱花后立即出锅。",
+          "durationSeconds": 60,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "番茄成熟度不同，糖量应在出锅前尝味后再调整。",
+        "鸡蛋第一次只炒到八成熟，回锅后口感更嫩。"
+      ],
+      "allergens": [
+        "蛋类"
+      ],
+      "sources": [
+        {
+          "title": "自由时报食谱自由配：番茄炒蛋",
+          "url": "https://food.ltn.com.tw/article/4530"
+        },
+        {
+          "title": "庄师傅的厨房：番茄炒蛋",
+          "url": "https://www.youtube.com/watch?v=d6Sub0-r1nA"
+        }
+      ],
+      "totalMinutes": 15,
+      "primaryIngredientIds": [
+        "ing_012",
+        "ing_025"
+      ],
+      "methodIds": [
+        "method_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_green_pepper_pork",
+      "name": "青椒炒肉",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "青椒",
+        "猪肉"
+      ],
+      "methods": [
+        "爆炒"
+      ],
+      "flavors": [
+        "咸鲜",
+        "微辣"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 12,
+      "cookMinutes": 8,
+      "ingredients": [
+        {
+          "ingredientId": "ing_044",
+          "name": "青椒",
+          "amount": 3,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_069",
+          "name": "猪里脊",
+          "amount": 200,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 4,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切配",
+          "description": "青椒去蒂去籽切片；猪肉逆纹切薄片；大蒜切片。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "腌肉",
+          "description": "猪肉加生抽、料酒和淀粉抓匀，静置 10 分钟。",
+          "durationSeconds": 600,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煸青椒",
+          "description": "干锅或少油将青椒炒至表面微皱、颜色仍鲜亮，先盛出。",
+          "durationSeconds": 120,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "滑炒肉片",
+          "description": "锅中加油，下蒜片和肉片快速拨散，肉片变色后停止久炒。",
+          "durationSeconds": 120,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "合炒调味",
+          "description": "青椒回锅，加盐快速翻匀，确认猪肉熟透后出锅。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "肉片逆纹切、短时间腌制，较不易发柴。",
+        "青椒先煸后合炒，可减少锅中出水。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：青椒炒肉",
+          "url": "https://m.xiachufang.com/recipe/100608366/"
+        },
+        {
+          "title": "下厨房：妈妈版青椒炒肉",
+          "url": "https://www.xiachufang.com/recipe/105950774/"
+        }
+      ],
+      "totalMinutes": 20,
+      "primaryIngredientIds": [
+        "ing_044",
+        "ing_070"
+      ],
+      "methodIds": [
+        "method_high_heat_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_stir_fried_beef",
+      "name": "小炒牛肉",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "牛肉",
+        "香菜"
+      ],
+      "methods": [
+        "爆炒"
+      ],
+      "flavors": [
+        "香辣",
+        "咸鲜"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 6,
+      "ingredients": [
+        {
+          "ingredientId": "ing_037",
+          "name": "牛里脊",
+          "amount": 250,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_057",
+          "name": "香菜",
+          "amount": 60,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_062",
+          "name": "小米椒",
+          "amount": 3,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_042",
+          "name": "泡椒",
+          "amount": 20,
+          "unit": "克",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 3,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 5,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切牛肉",
+          "description": "牛肉逆纹切薄片；香菜切段；辣椒和大蒜切碎。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "上浆",
+          "description": "牛肉加生抽、料酒、淀粉和 5 毫升食用油抓匀，腌 10 分钟。",
+          "durationSeconds": 600,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炒香料头",
+          "description": "锅烧热加油，下蒜、辣椒和泡椒炒出香味。",
+          "durationSeconds": 30,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "快速炒牛肉",
+          "description": "倒入牛肉摊开，快速翻炒至大部分变色。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": "全程保持高温，避免久炒出水。"
+        },
+        {
+          "order": 3,
+          "title": "加入香菜",
+          "description": "下香菜梗和香菜叶，加盐翻匀；牛肉刚熟即出锅。",
+          "durationSeconds": 30,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "牛肉必须逆纹切片。",
+        "不吃辣可去掉小米椒与泡椒，改用青椒。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "乐做菜：小炒牛肉",
+          "url": "https://www.lezuocai.com/recipe/1136453/"
+        },
+        {
+          "title": "Cookpad：小炒牛肉",
+          "url": "https://cookpad.com/tw/%E9%A3%9F%E8%AD%9C/25410983"
+        }
+      ],
+      "totalMinutes": 21,
+      "primaryIngredientIds": [
+        "ing_039",
+        "ing_057"
+      ],
+      "methodIds": [
+        "method_high_heat_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_perilla_beef",
+      "name": "紫苏炒牛肉",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "牛肉",
+        "紫苏"
+      ],
+      "methods": [
+        "爆炒"
+      ],
+      "flavors": [
+        "清香",
+        "咸鲜",
+        "微辣"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 6,
+      "ingredients": [
+        {
+          "ingredientId": "ing_037",
+          "name": "牛里脊",
+          "amount": 250,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_074",
+          "name": "紫苏叶",
+          "amount": 25,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_044",
+          "name": "青椒",
+          "amount": 1,
+          "unit": "个",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_062",
+          "name": "小米椒",
+          "amount": 2,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 3,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_018",
+          "name": "蚝油",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 5,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切配",
+          "description": "牛肉逆纹切薄片；紫苏叶洗净沥干后切粗丝；椒、蒜切好。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "腌牛肉",
+          "description": "牛肉加入生抽、淀粉和 5 毫升油抓匀，腌 10 分钟。",
+          "durationSeconds": 600,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "爆香配料",
+          "description": "热锅加油，下蒜和椒快速炒香。",
+          "durationSeconds": 30,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒牛肉",
+          "description": "牛肉入锅摊开，迅速翻炒至约八成熟。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "放紫苏收尾",
+          "description": "加入蚝油和紫苏叶，翻炒至叶片刚软、牛肉熟透，立即出锅。",
+          "durationSeconds": 30,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "紫苏最后加入，香气更突出。",
+        "紫苏含水，清洗后要充分沥干。"
+      ],
+      "allergens": [
+        "大豆",
+        "贝类（蚝油）",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：紫苏爆炒牛肉",
+          "url": "https://m.xiachufang.com/recipe/107544460/"
+        }
+      ],
+      "totalMinutes": 21,
+      "primaryIngredientIds": [
+        "ing_039",
+        "ing_073"
+      ],
+      "methodIds": [
+        "method_high_heat_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_potato_beef_stew",
+      "name": "土豆炖牛肉",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "牛肉",
+        "土豆"
+      ],
+      "methods": [
+        "炖煮"
+      ],
+      "flavors": [
+        "咸鲜",
+        "醇香"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 75,
+      "ingredients": [
+        {
+          "ingredientId": "ing_038",
+          "name": "牛腩",
+          "amount": 500,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_052",
+          "name": "土豆",
+          "amount": 2,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_019",
+          "name": "胡萝卜",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_064",
+          "name": "洋葱",
+          "amount": 0.5,
+          "unit": "个",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 4,
+          "unit": "片",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_001",
+          "name": "八角",
+          "amount": 1,
+          "unit": "个",
+          "group": "香料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 3,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_047",
+          "name": "热水",
+          "amount": 900,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "处理食材",
+          "description": "牛腩切 3 厘米块；土豆、胡萝卜和洋葱切块。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "焯牛肉",
+          "description": "牛腩冷水下锅，煮开后撇沫，捞出用温水冲净。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炒香牛肉",
+          "description": "锅加油，下洋葱、姜和牛肉翻炒至表面略收紧，加生抽、料酒炒匀。",
+          "durationSeconds": 180,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "先炖牛肉",
+          "description": "加入热水和八角，煮开后转小火，加盖炖约 50 分钟。",
+          "durationSeconds": 3000,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "加入根茎菜",
+          "description": "加入土豆和胡萝卜，再炖约 20 分钟至牛肉软、土豆熟，最后加盐。",
+          "durationSeconds": 1200,
+          "heatLevel": "小火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "土豆后放，避免长时间炖煮后完全碎化。",
+        "途中需要补水时使用热水。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：土豆炖牛肉",
+          "url": "https://mip.xiachufang.com/recipe/26614/"
+        },
+        {
+          "title": "象印官网：土豆炖牛肉",
+          "url": "https://www.zojirushi-china.com/activity/recipe/grill-nabe/tudoudunniurou/"
+        }
+      ],
+      "totalMinutes": 90,
+      "primaryIngredientIds": [
+        "ing_039",
+        "ing_052"
+      ],
+      "methodIds": [
+        "method_stew"
+      ]
+    },
+    {
+      "id": "recipe_braised_beef",
+      "name": "红烧牛肉",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "牛肉"
+      ],
+      "methods": [
+        "红烧",
+        "炖煮"
+      ],
+      "flavors": [
+        "酱香",
+        "咸鲜"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 90,
+      "ingredients": [
+        {
+          "ingredientId": "ing_038",
+          "name": "牛腩",
+          "amount": 600,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 5,
+          "unit": "片",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_007",
+          "name": "大葱",
+          "amount": 1,
+          "unit": "段",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 25,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_031",
+          "name": "老抽",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_005",
+          "name": "冰糖",
+          "amount": 10,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_001",
+          "name": "八角",
+          "amount": 1,
+          "unit": "个",
+          "group": "香料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_016",
+          "name": "桂皮",
+          "amount": 1,
+          "unit": "小段",
+          "group": "香料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_059",
+          "name": "香叶",
+          "amount": 1,
+          "unit": "片",
+          "group": "香料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_047",
+          "name": "热水",
+          "amount": 1000,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切块焯水",
+          "description": "牛腩切块后冷水入锅，煮开撇沫，捞出冲净并沥水。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "备香料",
+          "description": "姜切片，大葱切段；香料用清水快速冲去浮尘。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炒糖与牛肉",
+          "description": "锅中加油和冰糖，小火融化至浅琥珀色，下牛肉翻匀。",
+          "durationSeconds": 180,
+          "heatLevel": "小火",
+          "tip": "糖色不要熬黑，避免发苦。"
+        },
+        {
+          "order": 2,
+          "title": "调味上色",
+          "description": "加葱姜香料、料酒、生抽和老抽，翻炒至香气释放。",
+          "durationSeconds": 120,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "小火烧软",
+          "description": "加入热水没过牛肉，煮开后小火加盖炖 70—80 分钟。",
+          "durationSeconds": 4500,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 4,
+          "title": "收汁调咸",
+          "description": "牛肉软烂后去掉香料，加盐并开中火收至汤汁略浓。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "不同部位软化时间不同，以筷子可轻松插入为准。",
+        "老抽主要负责上色，不宜过量。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "HowTo Food Edition：红烧牛肉",
+          "url": "https://howtofoodedition.com/zh/cook/meat/how-to-cook-pot-roast"
+        },
+        {
+          "title": "维基百科：红烧牛肉",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BA%A2%E7%83%A7%E7%89%9B%E8%82%89"
+        }
+      ],
+      "totalMinutes": 105,
+      "primaryIngredientIds": [
+        "ing_039"
+      ],
+      "methodIds": [
+        "method_braise",
+        "method_stew"
+      ]
+    },
+    {
+      "id": "recipe_cola_wings",
+      "name": "可乐鸡翅",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "鸡翅",
+        "可乐"
+      ],
+      "methods": [
+        "红烧"
+      ],
+      "flavors": [
+        "咸甜",
+        "焦香"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 10,
+      "cookMinutes": 30,
+      "ingredients": [
+        {
+          "ingredientId": "ing_024",
+          "name": "鸡翅中",
+          "amount": 8,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_017",
+          "name": "含糖可乐",
+          "amount": 330,
+          "unit": "毫升",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 4,
+          "unit": "片",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 12,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_031",
+          "name": "老抽",
+          "amount": 3,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "处理鸡翅",
+          "description": "鸡翅洗净，在背面浅划两刀；用厨房纸吸干表面水分。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "焯水",
+          "description": "鸡翅冷水入锅，加姜片和料酒，水开后撇沫捞出，温水洗净并擦干。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煎上色",
+          "description": "锅中薄薄刷油，鸡翅两面煎至微金黄。",
+          "durationSeconds": 300,
+          "heatLevel": "中小火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "加可乐焖煮",
+          "description": "加入可乐、生抽和老抽，煮开后转中小火加盖焖约 15 分钟。",
+          "durationSeconds": 900,
+          "heatLevel": "中小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "确认熟透并收汁",
+          "description": "开盖翻动，确认鸡翅中心熟透、无粉红肉色，再收至酱汁能裹住鸡翅。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "鸡翅焯水后要擦干再煎，减少溅油。",
+        "收汁后期糖分浓缩，需勤翻动防止焦糊。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：可乐鸡翅",
+          "url": "https://m.xiachufang.com/recipe/1000229/"
+        },
+        {
+          "title": "维基百科：可乐鸡翅",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8F%AF%E4%B9%90%E9%B8%A1%E7%BF%85"
+        }
+      ],
+      "totalMinutes": 40,
+      "primaryIngredientIds": [
+        "ing_023",
+        "ing_030"
+      ],
+      "methodIds": [
+        "method_braise"
+      ]
+    },
+    {
+      "id": "recipe_mushroom_chicken",
+      "name": "香菇滑鸡",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "鸡腿肉",
+        "香菇"
+      ],
+      "methods": [
+        "清蒸"
+      ],
+      "flavors": [
+        "咸鲜",
+        "菌香"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 20,
+      "cookMinutes": 18,
+      "ingredients": [
+        {
+          "ingredientId": "ing_046",
+          "name": "去骨鸡腿肉",
+          "amount": 350,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_014",
+          "name": "干香菇",
+          "amount": 4,
+          "unit": "朵",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 3,
+          "unit": "片",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_018",
+          "name": "蚝油",
+          "amount": 6,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 5,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 2,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "泡发切配",
+          "description": "干香菇泡软后挤干切片；鸡腿肉切 2 厘米块；姜切丝。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "腌鸡肉",
+          "description": "鸡肉加生抽、蚝油、料酒、糖、盐和淀粉抓匀，最后拌油，腌 15 分钟。",
+          "durationSeconds": 900,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "铺盘",
+          "description": "香菇与鸡肉拌匀后平铺在浅盘中，避免堆得过厚。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "上汽蒸熟",
+          "description": "蒸锅水开后放入，大火蒸约 15 分钟；最厚鸡块熟透、无粉红色后取出。",
+          "durationSeconds": 900,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "撒葱出锅",
+          "description": "轻轻拌匀盘中汤汁，按喜好撒葱花。",
+          "durationSeconds": 30,
+          "heatLevel": "",
+          "tip": "不要食用未熟鸡肉。"
+        }
+      ],
+      "tips": [
+        "鸡腿肉比鸡胸肉更适合蒸制。",
+        "盘子越深、鸡块越大，蒸制时间越需延长。"
+      ],
+      "allergens": [
+        "大豆",
+        "贝类（蚝油）",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "豆果美食：香菇滑鸡",
+          "url": "https://www.douguo.com/cookbook/1263522.html"
+        },
+        {
+          "title": "美食天下：香菇滑鸡",
+          "url": "https://home.meishichina.com/recipe-483375.html"
+        }
+      ],
+      "totalMinutes": 38,
+      "primaryIngredientIds": [
+        "ing_027",
+        "ing_058"
+      ],
+      "methodIds": [
+        "method_steam"
+      ]
+    },
+    {
+      "id": "recipe_kung_pao_chicken",
+      "name": "宫保鸡丁",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "鸡肉",
+        "花生"
+      ],
+      "methods": [
+        "爆炒"
+      ],
+      "flavors": [
+        "糊辣",
+        "酸甜",
+        "咸鲜"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 20,
+      "cookMinutes": 8,
+      "ingredients": [
+        {
+          "ingredientId": "ing_046",
+          "name": "去骨鸡腿肉",
+          "amount": 300,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_051",
+          "name": "熟花生米",
+          "amount": 50,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_007",
+          "name": "大葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_013",
+          "name": "干辣椒",
+          "amount": 6,
+          "unit": "个",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_020",
+          "name": "花椒",
+          "amount": 1,
+          "unit": "克",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 12,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_006",
+          "name": "陈醋",
+          "amount": 12,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 10,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 6,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "处理鸡丁",
+          "description": "鸡腿肉切约 1.5 厘米丁，加料酒、少量生抽、盐和一半淀粉抓匀，腌 15 分钟。",
+          "durationSeconds": 900,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调碗汁",
+          "description": "剩余生抽、陈醋、白糖、淀粉与 25 毫升清水混匀；葱切小段，干辣椒去籽切段。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "滑炒鸡丁",
+          "description": "热锅加油，鸡丁快速炒散，表面变白后先盛出。",
+          "durationSeconds": 90,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒香糊辣味",
+          "description": "余油中小火炒香花椒和干辣椒，避免炒黑；加入葱段。",
+          "durationSeconds": 45,
+          "heatLevel": "中小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "回锅挂汁",
+          "description": "鸡丁回锅，沿锅边倒入碗汁，大火翻至鸡肉熟透、芡汁明亮。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 4,
+          "title": "加入花生",
+          "description": "关火前加入熟花生米，快速翻匀出锅。",
+          "durationSeconds": 15,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "花生最后放，才能保持脆度。",
+        "碗汁中的淀粉会沉底，入锅前再搅一次。"
+      ],
+      "allergens": [
+        "花生",
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：宫保鸡丁（家常版）",
+          "url": "https://www.xiachufang.com/recipe/102205755/"
+        },
+        {
+          "title": "美食天下：传统制作宫保鸡丁",
+          "url": "https://home.meishichina.com/recipe-23212.html"
+        }
+      ],
+      "totalMinutes": 28,
+      "primaryIngredientIds": [
+        "ing_026",
+        "ing_022"
+      ],
+      "methodIds": [
+        "method_high_heat_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_mapo_tofu",
+      "name": "麻婆豆腐",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "豆腐",
+        "肉末"
+      ],
+      "methods": [
+        "红烧"
+      ],
+      "flavors": [
+        "麻辣",
+        "咸鲜"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 12,
+      "cookMinutes": 12,
+      "ingredients": [
+        {
+          "ingredientId": "ing_036",
+          "name": "嫩豆腐",
+          "amount": 400,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_071",
+          "name": "猪肉末",
+          "amount": 100,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_043",
+          "name": "郫县豆瓣酱",
+          "amount": 20,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_010",
+          "name": "豆豉",
+          "amount": 8,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_021",
+          "name": "花椒粉",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 5,
+          "unit": "克",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 8,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 18,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 250,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切豆腐",
+          "description": "豆腐切 2 厘米块；姜蒜切末；葱切花。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "盐水温豆腐",
+          "description": "豆腐放入微沸淡盐水中约 1 分钟，轻轻捞出沥水。",
+          "durationSeconds": 60,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "调水淀粉",
+          "description": "淀粉与 30 毫升清水混匀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炒酥肉末",
+          "description": "锅中加油，下肉末炒散至变色、略出油。",
+          "durationSeconds": 120,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒香酱料",
+          "description": "加入豆瓣酱、豆豉和姜蒜末，小火炒出红油与香气。",
+          "durationSeconds": 60,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "烧豆腐",
+          "description": "加清水和生抽煮开，放豆腐轻推均匀，小火烧 5 分钟。",
+          "durationSeconds": 300,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 4,
+          "title": "分次勾芡",
+          "description": "水淀粉再次搅匀，分 2 次淋入并轻推，汤汁包裹豆腐后关火；撒花椒粉和葱花。",
+          "durationSeconds": 90,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "豆腐入锅后以推锅或锅铲背轻推，减少破碎。",
+        "豆瓣酱咸度较高，建议尝味后再决定是否加盐。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分豆瓣酱/酱油）"
+      ],
+      "sources": [
+        {
+          "title": "美食天堂：麻婆豆腐家常做法",
+          "url": "https://www.youtube.com/watch?v=9KoWxx94XXY"
+        },
+        {
+          "title": "维基百科：麻婆豆腐",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BA%BB%E5%A9%86%E8%B1%86%E8%85%90"
+        }
+      ],
+      "totalMinutes": 24,
+      "primaryIngredientIds": [
+        "ing_011",
+        "ing_048"
+      ],
+      "methodIds": [
+        "method_braise"
+      ]
+    },
+    {
+      "id": "recipe_home_style_tofu",
+      "name": "家常豆腐",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "豆腐",
+        "木耳"
+      ],
+      "methods": [
+        "煎",
+        "红烧"
+      ],
+      "flavors": [
+        "咸鲜",
+        "微辣"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 15,
+      "ingredients": [
+        {
+          "ingredientId": "ing_004",
+          "name": "北豆腐",
+          "amount": 400,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_041",
+          "name": "泡发木耳",
+          "amount": 50,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_044",
+          "name": "青椒",
+          "amount": 1,
+          "unit": "个",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_019",
+          "name": "胡萝卜",
+          "amount": 50,
+          "unit": "克",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_043",
+          "name": "郫县豆瓣酱",
+          "amount": 12,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 5,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 25,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 150,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切配",
+          "description": "豆腐切约 1 厘米厚片；木耳撕小朵；青椒和胡萝卜切片；蒜切末。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调芡汁",
+          "description": "生抽、淀粉和清水混合均匀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煎豆腐",
+          "description": "锅中加油，将豆腐两面煎至浅金黄，盛出。",
+          "durationSeconds": 360,
+          "heatLevel": "中火",
+          "tip": "一面定型后再翻，减少破碎。"
+        },
+        {
+          "order": 2,
+          "title": "炒配菜",
+          "description": "余油中炒香蒜末和豆瓣酱，加入木耳、胡萝卜和青椒翻炒。",
+          "durationSeconds": 120,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "烧至入味",
+          "description": "放回豆腐，倒入芡汁，小火烧 3—4 分钟，汤汁略浓后出锅。",
+          "durationSeconds": 240,
+          "heatLevel": "小火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "木耳需完全泡发并清洗干净。",
+        "北豆腐含水较少，更容易煎成形。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分豆瓣酱/酱油）"
+      ],
+      "sources": [
+        {
+          "title": "豆果美食：家常豆腐",
+          "url": "https://www.douguo.com/cookbook/1432525.html"
+        }
+      ],
+      "totalMinutes": 30,
+      "primaryIngredientIds": [
+        "ing_011",
+        "ing_035"
+      ],
+      "methodIds": [
+        "method_pan_fry",
+        "method_braise"
+      ]
+    },
+    {
+      "id": "recipe_braised_tofu",
+      "name": "红烧豆腐",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "豆腐"
+      ],
+      "methods": [
+        "红烧"
+      ],
+      "flavors": [
+        "酱香",
+        "咸鲜"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 8,
+      "cookMinutes": 12,
+      "ingredients": [
+        {
+          "ingredientId": "ing_004",
+          "name": "北豆腐",
+          "amount": 400,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_031",
+          "name": "老抽",
+          "amount": 3,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_018",
+          "name": "蚝油",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 6,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 180,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切配",
+          "description": "豆腐切 2 厘米块；蒜切末；葱白和葱绿分开切。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调红烧汁",
+          "description": "生抽、老抽、蚝油、糖、淀粉和清水搅匀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煎豆腐",
+          "description": "锅中加油，将豆腐煎至多面微黄定型。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "烧汁入味",
+          "description": "加入蒜末和葱白炒香，倒入红烧汁，轻推豆腐后小火烧 4 分钟。",
+          "durationSeconds": 240,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "收汁",
+          "description": "转中火收至酱汁能薄薄裹住豆腐，撒葱绿出锅。",
+          "durationSeconds": 60,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "料汁含淀粉，入锅前需再次搅匀。",
+        "若使用嫩豆腐，可跳过煎制，直接轻烧并减少翻动。"
+      ],
+      "allergens": [
+        "大豆",
+        "贝类（蚝油）",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：红烧豆腐",
+          "url": "https://m.xiachufang.com/recipe/104366184/"
+        }
+      ],
+      "totalMinutes": 20,
+      "primaryIngredientIds": [
+        "ing_011"
+      ],
+      "methodIds": [
+        "method_braise"
+      ]
+    },
+    {
+      "id": "recipe_garlic_broccoli",
+      "name": "蒜蓉西兰花",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "西兰花",
+        "大蒜"
+      ],
+      "methods": [
+        "炒"
+      ],
+      "flavors": [
+        "蒜香",
+        "清淡"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 10,
+      "cookMinutes": 5,
+      "ingredients": [
+        {
+          "ingredientId": "ing_053",
+          "name": "西兰花",
+          "amount": 350,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 4,
+          "unit": "瓣",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 12,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 30,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "拆洗西兰花",
+          "description": "西兰花切成均匀小朵，粗梗削去老皮后切片；用流动水洗净。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "切蒜与调薄芡",
+          "description": "蒜切末；若使用薄芡，将淀粉与清水调匀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "快速焯水",
+          "description": "水沸后加少许盐，先下梗片再下花朵，焯约 60 秒后捞出沥水。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒香蒜末",
+          "description": "锅中加油，小火炒香约三分之二蒜末，不要炒焦。",
+          "durationSeconds": 30,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "快速合炒",
+          "description": "下西兰花转大火翻炒，加盐；按喜好淋薄芡，关火后拌入剩余生蒜末。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "花朵大小尽量一致，受热更均匀。",
+        "焯水后充分沥水，避免合炒时出汤。"
+      ],
+      "allergens": [],
+      "sources": [
+        {
+          "title": "一亩田：蒜蓉西兰花关键做法",
+          "url": "https://www.ymt.com/argtech/WB6fXc76"
+        }
+      ],
+      "totalMinutes": 15,
+      "primaryIngredientIds": [
+        "ing_053",
+        "ing_008"
+      ],
+      "methodIds": [
+        "method_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_shredded_potato",
+      "name": "清炒土豆丝",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "土豆"
+      ],
+      "methods": [
+        "爆炒"
+      ],
+      "flavors": [
+        "清爽",
+        "咸鲜"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 12,
+      "cookMinutes": 4,
+      "ingredients": [
+        {
+          "ingredientId": "ing_052",
+          "name": "土豆",
+          "amount": 2,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_044",
+          "name": "青椒",
+          "amount": 0.5,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_034",
+          "name": "米醋",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切丝清洗",
+          "description": "土豆去皮切均匀细丝，用清水淘洗 2—3 次至水较清，浸泡 5 分钟后充分沥干。",
+          "durationSeconds": 300,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "切辅料",
+          "description": "青椒切丝，蒜切片。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "爆香蒜片",
+          "description": "锅烧热加油，下蒜片快速炒香。",
+          "durationSeconds": 15,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "大火炒土豆丝",
+          "description": "倒入土豆丝持续快速翻炒；若锅太干，可沿锅边加少量热水。",
+          "durationSeconds": 90,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "调味出锅",
+          "description": "加入青椒丝、盐和米醋，再炒至土豆丝断生但仍脆，立即出锅。",
+          "durationSeconds": 45,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "淘洗掉表面淀粉并沥干，是减少粘锅的关键。",
+        "盐接近出锅时再加，有助保持爽脆。"
+      ],
+      "allergens": [],
+      "sources": [
+        {
+          "title": "休闲煮食：清炒土豆丝",
+          "url": "https://www.youtube.com/watch?v=-mFrcGfCyRM"
+        },
+        {
+          "title": "一亩田：清炒土豆丝食材与诀窍",
+          "url": "https://www.ymt.com/health_product/vpml29F4"
+        }
+      ],
+      "totalMinutes": 16,
+      "primaryIngredientIds": [
+        "ing_052"
+      ],
+      "methodIds": [
+        "method_high_heat_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_braised_eggplant",
+      "name": "红烧茄子",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "茄子"
+      ],
+      "methods": [
+        "红烧"
+      ],
+      "flavors": [
+        "酱香",
+        "咸鲜",
+        "微甜"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 12,
+      "ingredients": [
+        {
+          "ingredientId": "ing_066",
+          "name": "长茄子",
+          "amount": 2,
+          "unit": "根",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_044",
+          "name": "青椒",
+          "amount": 0.5,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 3,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 12,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_031",
+          "name": "老抽",
+          "amount": 3,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 6,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_034",
+          "name": "米醋",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 8,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 25,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 120,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "腌茄子",
+          "description": "茄子切滚刀块，撒约 1 克盐拌匀，静置 10 分钟后轻挤水分并擦干。",
+          "durationSeconds": 600,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调红烧汁",
+          "description": "生抽、老抽、糖、醋、淀粉和清水混匀；蒜切末。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煎软茄子",
+          "description": "锅中加油，茄子分批煎至表面微黄、内部变软。",
+          "durationSeconds": 360,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒香蒜末",
+          "description": "将茄子拨开或盛出，利用底油炒香蒜末。",
+          "durationSeconds": 20,
+          "heatLevel": "中小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "红烧收汁",
+          "description": "倒入料汁和青椒，轻翻茄子，小火烧至汤汁浓亮即可。",
+          "durationSeconds": 180,
+          "heatLevel": "小火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "腌后挤水可减少茄子吸油，但盐量要计入总调味。",
+        "茄子吸水后易溅油，入锅前务必擦干。"
+      ],
+      "allergens": [
+        "大豆",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：红烧茄子",
+          "url": "https://m.xiachufang.com/recipe/1000018/"
+        },
+        {
+          "title": "搜狐：家常红烧茄子",
+          "url": "https://www.sohu.com/a/992075846_122435169"
+        }
+      ],
+      "totalMinutes": 27,
+      "primaryIngredientIds": [
+        "ing_028"
+      ],
+      "methodIds": [
+        "method_braise"
+      ]
+    },
+    {
+      "id": "recipe_steamed_sea_bass",
+      "name": "清蒸鲈鱼",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "鲈鱼"
+      ],
+      "methods": [
+        "清蒸"
+      ],
+      "flavors": [
+        "鲜香",
+        "清淡"
+      ],
+      "difficulty": "中等",
+      "prepMinutes": 15,
+      "cookMinutes": 10,
+      "ingredients": [
+        {
+          "ingredientId": "ing_055",
+          "name": "鲜鲈鱼",
+          "amount": 1,
+          "unit": "条",
+          "group": "主料",
+          "required": true,
+          "notes": "约 500—600 克，已宰杀去鳞去内脏"
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 20,
+          "unit": "克",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 2,
+          "unit": "根",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_067",
+          "name": "蒸鱼豉油",
+          "amount": 25,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 15,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 1,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "清理鱼身",
+          "description": "去除鱼腹黑膜和残余鱼鳃，冲洗后彻底擦干；鱼身两侧浅划刀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "铺姜葱",
+          "description": "盘底垫姜片和葱段，鱼身抹少量盐和料酒，腹中放少量姜葱。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "沸水上锅",
+          "description": "蒸锅水完全沸腾后放鱼，加盖大火蒸约 8 分钟。",
+          "durationSeconds": 480,
+          "heatLevel": "大火",
+          "tip": "时间需按鱼的重量和厚度调整。"
+        },
+        {
+          "order": 2,
+          "title": "焖与验熟",
+          "description": "关火焖 1—2 分钟；最厚处鱼肉应由透明变不透明，并能与骨分离。",
+          "durationSeconds": 90,
+          "heatLevel": "关火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "换葱姜调味",
+          "description": "倒掉盘中腥水，去旧姜葱，铺新葱姜丝，淋蒸鱼豉油。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 4,
+          "title": "淋热油",
+          "description": "将食用油烧至明显热但不冒黑烟，均匀淋在葱姜丝上。",
+          "durationSeconds": 20,
+          "heatLevel": "大火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "必须使用气味正常的新鲜鱼，并彻底蒸熟。",
+        "不同炉具火力不同，首轮试做需记录实际成熟时间。"
+      ],
+      "allergens": [
+        "鱼类",
+        "大豆",
+        "麸质（部分豉油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：10分钟清蒸鲈鱼",
+          "url": "https://www.xiachufang.com/recipe/106655348/"
+        },
+        {
+          "title": "下厨房：王刚清蒸鲈鱼",
+          "url": "https://m.xiachufang.com/recipe/106522378/"
+        }
+      ],
+      "totalMinutes": 25,
+      "primaryIngredientIds": [
+        "ing_033"
+      ],
+      "methodIds": [
+        "method_steam"
+      ]
+    },
+    {
+      "id": "recipe_pan_fried_tofu",
+      "name": "香煎豆腐",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "豆腐"
+      ],
+      "methods": [
+        "煎"
+      ],
+      "flavors": [
+        "外香内嫩",
+        "咸鲜"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 8,
+      "cookMinutes": 12,
+      "ingredients": [
+        {
+          "ingredientId": "ing_004",
+          "name": "北豆腐",
+          "amount": 400,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_025",
+          "name": "鸡蛋",
+          "amount": 1,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_008",
+          "name": "大蒜",
+          "amount": 2,
+          "unit": "瓣",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_062",
+          "name": "小米椒",
+          "amount": 1,
+          "unit": "个",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_049",
+          "name": "生抽",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_018",
+          "name": "蚝油",
+          "amount": 8,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_003",
+          "name": "白糖",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 80,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切豆腐",
+          "description": "豆腐切约 1 厘米厚片，用厨房纸轻压吸去表面水分。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调料汁",
+          "description": "生抽、蚝油、糖和清水混匀；蒜和辣椒切末；使用鸡蛋时打散备用。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煎至定型",
+          "description": "豆腐可薄裹蛋液后入油锅，中火煎至一面金黄再翻面。",
+          "durationSeconds": 420,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "加入料汁",
+          "description": "两面上色后加入蒜末和辣椒，再倒入料汁，小火煨 2 分钟。",
+          "durationSeconds": 120,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "收汁出锅",
+          "description": "汤汁略收浓时撒葱花，轻推均匀后出锅。",
+          "durationSeconds": 60,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "豆腐表面越干，越不易粘锅和溅油。",
+        "翻面不要过早，底部定型后更完整。"
+      ],
+      "allergens": [
+        "大豆",
+        "蛋类（可选）",
+        "贝类（蚝油）",
+        "麸质（部分酱油）"
+      ],
+      "sources": [
+        {
+          "title": "下厨房：外焦里嫩的香煎豆腐",
+          "url": "https://hanwuji.xiachufang.com/recipe/106839961/"
+        }
+      ],
+      "totalMinutes": 20,
+      "primaryIngredientIds": [
+        "ing_011"
+      ],
+      "methodIds": [
+        "method_pan_fry"
+      ]
+    },
+    {
+      "id": "recipe_shrimp_egg",
+      "name": "虾仁炒蛋",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "早餐",
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "虾仁",
+        "鸡蛋"
+      ],
+      "methods": [
+        "炒"
+      ],
+      "flavors": [
+        "鲜香",
+        "清淡"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 12,
+      "cookMinutes": 6,
+      "ingredients": [
+        {
+          "ingredientId": "ing_056",
+          "name": "鲜虾仁",
+          "amount": 180,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_025",
+          "name": "鸡蛋",
+          "amount": 4,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 5,
+          "unit": "毫升",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 3,
+          "unit": "克",
+          "group": "腌料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_002",
+          "name": "白胡椒粉",
+          "amount": 0.5,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_050",
+          "name": "食用油",
+          "amount": 20,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "处理虾仁",
+          "description": "虾仁去虾线、冲洗后擦干，加料酒、少量盐和淀粉抓匀，腌 8 分钟。",
+          "durationSeconds": 480,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调蛋液",
+          "description": "鸡蛋打散，加剩余盐和白胡椒；葱切花。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "滑熟虾仁",
+          "description": "热锅加少量油，下虾仁翻炒至卷曲、由半透明变不透明，先盛出。",
+          "durationSeconds": 90,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "炒蛋与虾仁",
+          "description": "锅中补油，倒入蛋液；底部凝固时推成大块，加入虾仁和葱花。",
+          "durationSeconds": 90,
+          "heatLevel": "中火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "确认熟透",
+          "description": "翻炒至虾仁完全熟透、蛋液无流动状态，立即出锅。",
+          "durationSeconds": 30,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "虾仁擦干再腌，炒时更不易出水。",
+        "蛋液仍略湿润时加入虾仁，完成后更嫩。"
+      ],
+      "allergens": [
+        "甲壳类",
+        "蛋类"
+      ],
+      "sources": [
+        {
+          "title": "The Woks of Life：虾仁炒蛋",
+          "url": "https://thewoksoflife.com/stir-fried-shrimp-eggs/"
+        }
+      ],
+      "totalMinutes": 18,
+      "primaryIngredientIds": [
+        "ing_054",
+        "ing_025"
+      ],
+      "methodIds": [
+        "method_stir_fry"
+      ]
+    },
+    {
+      "id": "recipe_winter_melon_rib_soup",
+      "name": "冬瓜排骨汤",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "午餐",
+        "晚餐"
+      ],
+      "primaryIngredients": [
+        "冬瓜",
+        "排骨"
+      ],
+      "methods": [
+        "炖煮"
+      ],
+      "flavors": [
+        "清鲜",
+        "汤羹"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 15,
+      "cookMinutes": 70,
+      "ingredients": [
+        {
+          "ingredientId": "ing_068",
+          "name": "猪肋排",
+          "amount": 500,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_009",
+          "name": "冬瓜",
+          "amount": 500,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_029",
+          "name": "姜",
+          "amount": 4,
+          "unit": "片",
+          "group": "辅料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_032",
+          "name": "料酒",
+          "amount": 10,
+          "unit": "毫升",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 3,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 1500,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "切配",
+          "description": "排骨切段并冲洗；冬瓜去瓤切约 2 厘米厚块，可按喜好保留外皮。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "焯排骨",
+          "description": "排骨冷水下锅，加 2 片姜和料酒，煮开后撇沫，捞出温水洗净。",
+          "durationSeconds": 300,
+          "heatLevel": "中火",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "炖排骨",
+          "description": "汤锅加入排骨、剩余姜片和清水，煮开后小火加盖炖约 45 分钟。",
+          "durationSeconds": 2700,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "加入冬瓜",
+          "description": "放入冬瓜继续煮 15—20 分钟，至冬瓜透明软熟但未碎。",
+          "durationSeconds": 1050,
+          "heatLevel": "小火",
+          "tip": ""
+        },
+        {
+          "order": 3,
+          "title": "调味",
+          "description": "出锅前加盐，撇去过多浮油，按喜好撒葱花。",
+          "durationSeconds": 60,
+          "heatLevel": "小火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "冬瓜后放，避免煮化。",
+        "一次加足水；若需补水，加入热水。"
+      ],
+      "allergens": [],
+      "sources": [
+        {
+          "title": "下厨房：冬瓜排骨汤",
+          "url": "https://m.xiachufang.com/recipe/261962/"
+        },
+        {
+          "title": "豆果美食：冬瓜排骨汤",
+          "url": "https://www.douguo.com/cookbook/852479.html"
+        }
+      ],
+      "totalMinutes": 85,
+      "primaryIngredientIds": [
+        "ing_009",
+        "ing_040"
+      ],
+      "methodIds": [
+        "method_stew"
+      ]
+    },
+    {
+      "id": "recipe_seaweed_egg_soup",
+      "name": "紫菜蛋花汤",
+      "servings": 2,
+      "validationStatus": "pending_test",
+      "statusLabel": "待试做",
+      "accessedAt": "2026-08-15",
+      "mealTypes": [
+        "早餐",
+        "午餐",
+        "晚餐",
+        "加餐"
+      ],
+      "primaryIngredients": [
+        "紫菜",
+        "鸡蛋"
+      ],
+      "methods": [
+        "水煮"
+      ],
+      "flavors": [
+        "鲜香",
+        "汤羹"
+      ],
+      "difficulty": "简单",
+      "prepMinutes": 5,
+      "cookMinutes": 5,
+      "ingredients": [
+        {
+          "ingredientId": "ing_015",
+          "name": "干紫菜",
+          "amount": 8,
+          "unit": "克",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_025",
+          "name": "鸡蛋",
+          "amount": 2,
+          "unit": "个",
+          "group": "主料",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_061",
+          "name": "小葱",
+          "amount": 1,
+          "unit": "根",
+          "group": "辅料",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_063",
+          "name": "盐",
+          "amount": 2,
+          "unit": "克",
+          "group": "调味",
+          "required": true,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_002",
+          "name": "白胡椒粉",
+          "amount": 0.5,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_060",
+          "name": "香油",
+          "amount": 3,
+          "unit": "毫升",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_065",
+          "name": "玉米淀粉",
+          "amount": 3,
+          "unit": "克",
+          "group": "调味",
+          "required": false,
+          "notes": ""
+        },
+        {
+          "ingredientId": "ing_045",
+          "name": "清水",
+          "amount": 700,
+          "unit": "毫升",
+          "group": "汤汁",
+          "required": true,
+          "notes": ""
+        }
+      ],
+      "prepSteps": [
+        {
+          "order": 1,
+          "title": "备紫菜",
+          "description": "紫菜撕成小片，若表面有沙需快速冲洗并沥干，放入汤碗。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "调蛋液",
+          "description": "鸡蛋打散；使用淀粉时与 20 毫升清水调匀。",
+          "durationSeconds": null,
+          "heatLevel": "",
+          "tip": ""
+        }
+      ],
+      "cookingSteps": [
+        {
+          "order": 1,
+          "title": "煮汤底",
+          "description": "清水烧开，加盐和白胡椒；可淋入薄薄水淀粉让汤体稍有承托力。",
+          "durationSeconds": 60,
+          "heatLevel": "大火",
+          "tip": ""
+        },
+        {
+          "order": 2,
+          "title": "形成蛋花",
+          "description": "转小火让水面平稳，将蛋液细线状绕圈淋入，等待约 10 秒再轻推。",
+          "durationSeconds": 30,
+          "heatLevel": "小火",
+          "tip": "不要立即大力搅动。"
+        },
+        {
+          "order": 3,
+          "title": "冲入紫菜",
+          "description": "蛋液凝固后关火，将热汤冲入盛有紫菜的碗中，滴香油并撒葱花。",
+          "durationSeconds": 20,
+          "heatLevel": "关火",
+          "tip": ""
+        }
+      ],
+      "tips": [
+        "紫菜不久煮，颜色和口感更好。",
+        "蛋液入锅后先等待凝固，再轻推形成大片蛋花。"
+      ],
+      "allergens": [
+        "蛋类",
+        "芝麻（香油可选）"
+      ],
+      "sources": [
+        {
+          "title": "大师家常菜：紫菜蛋花汤",
+          "url": "https://www.youtube.com/watch?v=Krm6JrPOKBk"
+        },
+        {
+          "title": "搜狐：紫菜蛋花汤下锅顺序",
+          "url": "https://www.sohu.com/a/459989257_121045224"
+        }
+      ],
+      "totalMinutes": 10,
+      "primaryIngredientIds": [
+        "ing_072",
+        "ing_025"
+      ],
+      "methodIds": [
+        "method_boiling"
+      ]
+    }
+  ]
+}

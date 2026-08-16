@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "methods": [
+    {
+      "id": "method_stir_fry",
+      "name": "炒",
+      "description": "中高火快速翻炒，适合鸡蛋、蔬菜和小块食材。"
+    },
+    {
+      "id": "method_high_heat_stir_fry",
+      "name": "爆炒",
+      "description": "高火短时间翻炒，适合薄片肉类和爽脆蔬菜。"
+    },
+    {
+      "id": "method_braise",
+      "name": "红烧",
+      "description": "先炒香或煎香，再用酱汁小火烧至入味。"
+    },
+    {
+      "id": "method_steam",
+      "name": "清蒸",
+      "description": "利用蒸汽成熟，突出食材原味。"
+    },
+    {
+      "id": "method_pan_fry",
+      "name": "煎",
+      "description": "少油使食材表面定型并产生焦香。"
+    },
+    {
+      "id": "method_stew",
+      "name": "炖煮",
+      "description": "加水长时间小火加热，使肉类软化或形成汤品。"
+    },
+    {
+      "id": "method_boiling",
+      "name": "水煮",
+      "description": "在水或清汤中短时间煮熟食材。"
+    }
+  ]
+}

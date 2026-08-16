@@ -1,0 +1,41 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": { "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/discover/discover",
+      "style": { "navigationBarTitleText": "找一道菜", "navigationBarBackgroundColor": "#F7F6F1", "navigationBarTextStyle": "black" }
+    },
+    {
+      "path": "pages/plan/plan",
+      "style": { "navigationBarTitleText": "今日菜单", "navigationBarBackgroundColor": "#F7F6F1", "navigationBarTextStyle": "black" }
+    },
+    {
+      "path": "pages/results/results",
+      "style": { "navigationBarTitleText": "匹配结果", "navigationBarBackgroundColor": "#F7F6F1", "navigationBarTextStyle": "black" }
+    },
+    {
+      "path": "pages/recipe/recipe",
+      "style": { "navigationBarTitleText": "菜谱详情", "navigationBarBackgroundColor": "#F7F6F1", "navigationBarTextStyle": "black" }
+    }
+  ],
+  "tabBar": {
+    "color": "#6D7772",
+    "selectedColor": "#174C3C",
+    "backgroundColor": "#FFFEFA",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/index/index", "text": "今天" },
+      { "pagePath": "pages/discover/discover", "text": "找菜" },
+      { "pagePath": "pages/plan/plan", "text": "菜单" }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "今天吃什么",
+    "navigationBarBackgroundColor": "#F7F6F1",
+    "backgroundColor": "#F7F6F1"
+  }
+}
